@@ -1,19 +1,24 @@
-## Analyseren ![telescope](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/872936cf-b909-4317-9630-f335da30ec66)
-
-[...]
-
-## Ontwerpen ![edit](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/3b61b882-5b8f-42b1-aa26-8c90ceb88b6d)
-
-[...]
-
-## Bouwen ![devices-code](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/df3e1529-94c2-4402-9d84-89784b22059a)
+## Analyseren ![telescope](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/e6184ee6-6584-411b-8e28-12e405c1ff15)
 
 
 [...]
 
-## Integreren ![world-upload](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/2a6d2431-eedf-4a65-8685-3eda168be3a2)
+## Ontwerpen d![edit](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/9596cc78-61c9-44eb-8688-cd00301324ae)
+
+
 [...]
 
-## Testen ![report-search](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/2c75005e-6d1e-4c1e-8909-fa82e6f1bec5)
+## Bouwen ![devices-code](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/0e3ad2c2-3100-48a0-a9a3-9b1f254d5759)
+
+
+
+[...]
+
+## Integreren ![world-upload](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/d5d53630-cbe6-4bab-8ac5-618c774c2c90)
+
+[...]
+
+## Testen ![report-search](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/a7b8ed1c-04cc-42ff-aea9-e88fa35ede80)
+ 
 
 Voor het testen heb ik 
