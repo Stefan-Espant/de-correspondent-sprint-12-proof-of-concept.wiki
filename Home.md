@@ -1,4 +1,5 @@
-## Analyseren ![telescope](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/e6184ee6-6584-411b-8e28-12e405c1ff15)
+## Analyseren ![telescope](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/6088b582-5f71-4652-874d-089b6047c0ed)
+
 
 
 [...]
