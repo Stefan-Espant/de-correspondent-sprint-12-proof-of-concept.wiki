@@ -4,7 +4,7 @@
 
 [...]
 
-## Ontwerpen d![edit](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/9596cc78-61c9-44eb-8688-cd00301324ae)
+## Ontwerpend![edit](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/9596cc78-61c9-44eb-8688-cd00301324ae)
 
 
 [...]
