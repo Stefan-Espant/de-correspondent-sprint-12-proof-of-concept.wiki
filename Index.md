@@ -4,6 +4,12 @@ Deze sprint begon ik eerst met het doorspitten van komende weken wat ik kond ver
 
 <img width="850" alt="Schermafbeelding 2023-06-05 om 11 00 30" src="https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/288df5f3-d6e6-4df1-bc91-3c1e286571a5">
 
+Voor de opdrachtgever heb ik ook een debriefing opgezet en opgestuurd via de mail. 
+Van ons team hadden we individueel een debriefing opgesteld en de mijne had gewonnen, die hebben we ook opgestuurd.
+
+<img width="677" alt="Schermafbeelding 2023-06-21 om 13 10 52" src="https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/a7d23362-90b2-4830-9f13-598c42d635b4">
+
+
 ## Ontwerpen ![edit](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/9596cc78-61c9-44eb-8688-cd00301324ae)
 
 
