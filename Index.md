@@ -73,3 +73,23 @@ Dit gold vooral voor de homepage, de detailpagina had zo z'n visuele afwijkingen
 ![Schermafbeelding 2023-06-20 om 13 58 06](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/243f4839-b49d-40a1-b410-c129d1861a2f)
 
 Zo was de afbeelding te breed voor mobiel, maar dit loste ik makkelijk op om de `width: 16em` te maken.
+
+## Visuele test
+
+Naast het testen op het `low-key` device, deed ik ook verschillende brillen op om te kijken hoe goed en hoe ver de site overeind bleef staan.
+
+De bril met een omgekeerde Retinitis Pigmentosa:
+
+![Schermafbeelding 2023-06-20 om 14 30 29](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/eef2c4a3-c341-4a30-979e-efca8b312127)
+
+De bril met een geel filter:
+
+![Schermafbeelding 2023-06-20 om 14 30 46](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/3a0f23b0-bc7b-4943-8efa-52e1fbab2e88)
+
+De bril met Macula degeneratie:
+
+![Schermafbeelding 2023-06-20 om 14 30 53](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/4e5b7892-2a92-402b-afb3-53e9656a97b4)
+
+Overzicht van alle brillen die ik op heb gezet.
+
+![Schermafbeelding 2023-06-20 om 14 31 03](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/04ec9bce-f878-46f9-82c7-0d4d0362b96d)
