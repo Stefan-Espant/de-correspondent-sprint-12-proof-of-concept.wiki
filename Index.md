@@ -41,7 +41,8 @@ Het grappige was dat ik een tussendoortje had boven m'n vel papier waarmee ik va
 
 ## Integreren ![world-upload](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/d5d53630-cbe6-4bab-8ac5-618c774c2c90)
 
-[...]
+Voor het integreren heb ik gebruik gemaakt van render.com om mijn project live te zetten. 
+
 
 ## Testen ![report-search](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/a7b8ed1c-04cc-42ff-aea9-e88fa35ede80)
  
