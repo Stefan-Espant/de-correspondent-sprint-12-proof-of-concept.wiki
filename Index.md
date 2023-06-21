@@ -43,6 +43,18 @@ Het grappige was dat ik een tussendoortje had boven m'n vel papier waarmee ik va
 
 Voor het integreren heb ik gebruik gemaakt van render.com om mijn project live te zetten. 
 
+## Problemen met code pushen in Github Desktop.
+
+![Schermafbeelding 2023-06-19 om 20 07 02](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/40f0538c-377a-4c84-af58-f19a43f2a0ab)
+
+In de laatste week lukte het mij niet om te pushen naar Github. Ik had daarvoor had in ons Discord kanaal een vraag te sturen of sommige mensen een oplossing hadden.
+
+![Schermafbeelding 2023-06-20 om 15 31 53](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/42353079-01e8-4166-af58-3913b26d86e8)
+
+Uiteindelijk heb ik de leertaak opnieuw moeten forken en de boel opnieuw moeten inrichten. Zo had ik de `wiki` en `read.me` overgebracht. Issues geplaatst en gekoppeld aan het projectboard. Het pushen werkten vanaf nu weer.
+
+Ik kreeg in eerste instantie een kleine paniek van hoe nu verder. Ook vanwege het tijdsdruk en de radeloosheid had ik toen besloten, naar mijn mening wel een radicale beslissing, om de repository opnieuw te forken. Maar achteraf gezien sta ik wel achter mijn keuze en heb ik er geen spijt van. Mochten anderen hier in de toekomst tegenaan lopen heb ik de kennis hoe dit opgelost kan worden.
+
 
 ## Testen ![report-search](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/a7b8ed1c-04cc-42ff-aea9-e88fa35ede80)
  
