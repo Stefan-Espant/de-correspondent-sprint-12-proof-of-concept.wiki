@@ -12,12 +12,30 @@ Van ons team hadden we individueel een debriefing opgesteld en de mijne had gewo
 
 ## Ontwerpen ![edit](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/9596cc78-61c9-44eb-8688-cd00301324ae)
 
+Op dinsdag 6 juni ontving ik de bestanden voor de API. Omdat er geen API live staat, zal ik dit lokaal moeten opzetten. 
+Ook kreeg ik een proefabonnement voor De Correspondent om onderzoek te doen naar de app. Ik fotografeerde de high fidelity flow van de app en zette dat in een Figma ontwerp.
 
-[...]
+![Schermafbeelding 2023-06-06 om 11 59 36](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/fe70af91-400e-4dc9-babc-542b6b398eb7)
+
+Hierop had ik mijn eigen schets gemaakt:
+![Schermafbeelding 2023-06-20 om 14 16 56](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/078cf61d-87d9-41e5-8f2c-9de42017c239)
+
+De week daarop, maandag 12 juni kreeg ik een workshop over creative coding. We kregen deze workshop na aanleiding van het tweedaags congres CSS Day. Laten we websites weer cool maken was het idee. We kregen de opdracht om eerst collages te maken en daaruit diverse schetsen te maken.
+
+De eerste schetsen waren bedoelt voor een horrific carousel die ook vrij psychidelisch eruit zou zien.
+
+![Schermafbeelding 2023-06-12 om 20 18 31](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/2864bbb8-ba95-45c7-825f-18b60c01b92e)
+
+Het tweede concept was een cheesy loader die niet draaide maar leek te druipen.
+
+![Schermafbeelding 2023-06-12 om 20 17 54](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/f5efb494-662b-4292-841e-e8ea0fc3b0ee)
+
+Tot slot had ik een loading screen geschetst in een risograph-achtige stijl. 
+Het grappige was dat ik een tussendoortje had boven m'n vel papier waarmee ik van de kruimels het ruis-effect maakte.
+
+![Schermafbeelding 2023-06-12 om 20 18 40](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/580f4bf6-944f-45be-ac24-5a5928cce6db)
 
 ## Bouwen ![devices-code](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/0e3ad2c2-3100-48a0-a9a3-9b1f254d5759)
-
-
 
 [...]
 
