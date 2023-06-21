@@ -45,6 +45,7 @@ Het grappige was dat ik een tussendoortje had boven m'n vel papier waarmee ik va
 
 ## Testen ![report-search](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/a7b8ed1c-04cc-42ff-aea9-e88fa35ede80)
  
+## Pagespeed Insights
 
 Voor het testen heb ik gebruik gemaakt van Pagespeed Insights. Als eerste testte ik de overzichtspagina. 
 Daar kreeg ik de volgende resultaten uit:
@@ -61,3 +62,14 @@ https://pagespeed.web.dev/analysis/https-stefan-de-correspondent-sprint-12-onren
 Desktop daarin tegen had op alle vlakken een goede score.  
 
 https://pagespeed.web.dev/analysis/https-stefan-de-correspondent-sprint-12-onrender-com/wig7h2fef4?hl=nl&form_factor=desktop
+
+## Device test
+Ik had mijn site getest op een mobiel van de HvA. Deze bleef verrassend goed overeind.
+
+![Schermafbeelding 2023-06-20 om 13 57 36](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/4c4f3d1e-e78b-44e3-9c56-1636568d8cb1)
+
+Dit gold vooral voor de homepage, de detailpagina had zo z'n visuele afwijkingen.
+
+![Schermafbeelding 2023-06-20 om 13 58 06](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/243f4839-b49d-40a1-b410-c129d1861a2f)
+
+Zo was de afbeelding te breed voor mobiel, maar dit loste ik makkelijk op om de `width: 16em` te maken.
