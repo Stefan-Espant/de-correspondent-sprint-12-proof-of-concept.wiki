@@ -1,8 +1,8 @@
 ## Analyseren ![telescope](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/6088b582-5f71-4652-874d-089b6047c0ed)
 
+Deze sprint begon ik eerst met het doorspitten van komende weken wat ik kond verwachten. Vervolgens kreeg ik een workshop over het inventariseren van de DLC. Dit deden we klassikaal in een Miro omgeving en benoemden we zoveel mogelijk principes en conventies die we al onder de knie hadden. Dit gaf voor mij weer een goed beeld van alle convensies die ik kan gebruiken per fase.
 
-
-[...]
+<img width="850" alt="Schermafbeelding 2023-06-05 om 11 00 30" src="https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/288df5f3-d6e6-4df1-bc91-3c1e286571a5">
 
 ## Ontwerpen ![edit](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/9596cc78-61c9-44eb-8688-cd00301324ae)
 
