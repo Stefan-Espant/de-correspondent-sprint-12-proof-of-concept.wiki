@@ -61,6 +61,8 @@ Dit maakte ik mogelijk om er een array omheen te zetten.
 		<% }); %> <% } %>
 ```
 
+<img width="1447" alt="Schermafbeelding 2023-06-22 om 10 30 39" src="https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/924833b6-78e0-466e-9674-963dfce28991">
+
 Ook pastte ik een LottieFiles animatie toe om een goeie eerste indruk te krijgen en zo de zero state te optimaliseren.
 Voor de browsers die geen `lottie-player` ondersteunen heb ik een stilstaand frame in een `svg` geplaatst om toch een beeld te kunnen tonen.
 
