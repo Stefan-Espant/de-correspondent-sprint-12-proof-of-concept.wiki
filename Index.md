@@ -43,6 +43,8 @@ Het grappige was dat ik een tussendoortje had boven m'n vel papier waarmee ik va
 
 Voor het integreren heb ik gebruik gemaakt van render.com om mijn project live te zetten. 
 
+<img width="1263" alt="Schermafbeelding 2023-06-22 om 09 48 29" src="https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/c623d8bf-2af3-4923-b6c9-b2d3f948a9c9">
+
 ## Problemen met code pushen in Github Desktop.
 
 ![Schermafbeelding 2023-06-19 om 20 07 02](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/40f0538c-377a-4c84-af58-f19a43f2a0ab)
