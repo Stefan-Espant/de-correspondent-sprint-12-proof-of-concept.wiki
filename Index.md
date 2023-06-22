@@ -37,7 +37,47 @@ Het grappige was dat ik een tussendoortje had boven m'n vel papier waarmee ik va
 
 ## Bouwen ![devices-code](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/0e3ad2c2-3100-48a0-a9a3-9b1f254d5759)
 
+De website heb ik gebouwd met twee pagina's: de `overzichtspagina` en de `detailpagina`.
+
+### Overzichtspagina
+
+De overzichtspagina is verbonden met de algemene .json API die ik eerder heb geupload. Hierdoor kon ik in node een externe link toevoegen om de data op te halen. De variabel noemde ik collectionJson
+
+```js
+const collectionsJson = "https://raw.githubusercontent.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/main/course/collections.json" 
+
+```
+
+Visueel heb ik met behulp van het `article` element alle podcasts weten in te laden.
+Dit maakte ik mogelijk om er een array omheen te zetten.
+
+```html
+		<!-- Genereert alle shows -->
+		<% if (data && data.length) { %> <%
+		data.forEach(collection => { %>
+		<article>
+			[...]
+		</article>
+		<% }); %> <% } %>
+```
+
+Ook pastte ik een LottieFiles animatie toe om een goeie eerste indruk te krijgen en zo de zero state te optimaliseren.
+Voor de browsers die geen `lottie-player` ondersteunen heb ik een stilstaand frame in een `svg` geplaatst om toch een beeld te kunnen tonen.
+
+```html
+    <div>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<lottie-player>
 [...]
+</lottie-player>
+<svg>
+</svg>
+</div>
+```
+
+
+![Schermafbeelding 2023-06-20 om 14 45 53](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/a6c5e6e6-7378-4a5d-bcfc-0940c3dfb468)
+
 
 ## Integreren ![world-upload](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/d5d53630-cbe6-4bab-8ac5-618c774c2c90)
 
