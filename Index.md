@@ -77,9 +77,60 @@ Voor de browsers die geen `lottie-player` ondersteunen heb ik een stilstaand fra
 </div>
 ```
 
-
 ![Schermafbeelding 2023-06-20 om 14 45 53](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/a6c5e6e6-7378-4a5d-bcfc-0940c3dfb468)
 
+### Detailpagina
+
+Op de detailpagina had ik een functie toegvoegd die een `background-color` dynamisch en afhankelijk van de show op de `body` plaatst.
+
+```html
+<body style="background-color: #<%= item.attributes.style.backgroundColor %>;">
+```
+
+Net als bij de overzichtspagina had ik hier ook een overzicht gebouwd van afleveringen in een `array`.
+
+```html
+	<section class="collection-episodes">
+		<div>
+			<h1>Alle afleveringen</h1>
+		</div>
+		<% if (itemData && itemData.data &&
+		itemData.data.length) { %>
+		<ul>
+			<% itemData.data.forEach(item => { %>
+			<li>
+				<span>
+					<h2><%= item.attributes.title %></h2>
+				</span>
+				<button type="button" title="afspelen">
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						class="icon icon-tabler icon-tabler-player-play"
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+						stroke-width="2"
+						stroke="currentColor"
+						fill="none"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					>
+						<path
+							stroke="none"
+							d="M0 0h24v24H0z"
+							fill="none"
+						></path>
+						<path d="M7 4v16l13 -8z"></path>
+					</svg>
+				</button>
+			</li>
+			<% }) %>
+		</ul>
+		<% } %>
+	</section>
+```
+
+![Schermafbeelding 2023-06-20 om 14 46 00](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/ccc69b90-8952-4dd7-a730-43eb8c3d15aa)
 
 ## Integreren ![world-upload](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/d5d53630-cbe6-4bab-8ac5-618c774c2c90)
 
