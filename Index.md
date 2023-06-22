@@ -55,7 +55,6 @@ Uiteindelijk heb ik de leertaak opnieuw moeten forken en de boel opnieuw moeten 
 
 Ik kreeg in eerste instantie een kleine paniek van hoe nu verder. Ook vanwege het tijdsdruk en de radeloosheid had ik toen besloten, naar mijn mening wel een radicale beslissing, om de repository opnieuw te forken. Maar achteraf gezien sta ik wel achter mijn keuze en heb ik er geen spijt van. Mochten anderen hier in de toekomst tegenaan lopen heb ik de kennis hoe dit opgelost kan worden.
 
-
 ## Testen ![report-search](https://github.com/Stefan-Espant/de-correspondent-sprint-12-proof-of-concept/assets/89298385/a7b8ed1c-04cc-42ff-aea9-e88fa35ede80)
  
 ## Pagespeed Insights
